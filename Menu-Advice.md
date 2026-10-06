@@ -19,6 +19,11 @@ Defaults: threshold T = 150k, 2T = 300k. The first matching row wins.
 
 "Cache now" comes from [Cache TTL](Cache-TTL): idle time compared with the TTL.
 
+A session past `ctx_smart_tokens` (the [smart zone](Context-and-Cost-Threshold#smart-zone-h))
+additionally gets a 🔵 `info` row — "answer quality may be degrading past this point." It's
+additive to whichever row above already matched, never replaces it, and it does not change the
+menu-bar severity dot.
+
 ## Today warnings
 
 These need at least **20 requests today** (`min_today_requests_to_judge`).
